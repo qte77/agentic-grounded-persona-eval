@@ -1,7 +1,7 @@
 ---
 # Dependabot: uv and github-actions, weekly, one grouped PR per ecosystem.
 # Cooldown: version updates skip releases younger than 7 days; security updates are not delayed.
-# No custom labels: Dependabot applies its default labels and creates them when missing.
+# No custom labels.
 version: 2
 updates:
   - package-ecosystem: "uv"
