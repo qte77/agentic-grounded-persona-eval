@@ -17,6 +17,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Docs (#4): `findings/README.md` and `README.md` now describe `verify_sourcing.py` as checking every
+  blockquote in the file (not only §Research), and not inline quotes; the Tooling section warns that
+  a global tool install can stall an unattended run; `research-analyst` expands collapsed sections
+  and sweeps several phrasings before any absence claim.
 - `live-evaluator` reads a per-persona brief written by the orchestrator, never the findings file, so a
   Phase 3 re-run can't see earlier verdicts (#1).
 - Claude Code `.claude/settings.json` sets `BASH_MAX_OUTPUT_LENGTH` to `15000` and
