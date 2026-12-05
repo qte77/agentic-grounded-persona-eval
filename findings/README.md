@@ -14,4 +14,7 @@ A findings file has three sections, written in order by the three phases:
 - **§Verdicts** — one subsection per persona from a real live-product run, plus a closing
   §Cross-persona synthesis (Phase 3)
 
-`scripts/verify_sourcing.py` checks §Research mechanically — every quote block needs a source URL.
+`scripts/verify_sourcing.py` scans the whole file mechanically for blockquotes (`>` lines) — every
+blockquote needs a markdown link to an `http(s)` source URL, wherever in the file it sits. It does
+not check quotes written inline (in persona voice or in a verdict), so keep quoted evidence in
+blockquotes.

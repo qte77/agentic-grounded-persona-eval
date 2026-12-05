@@ -30,6 +30,13 @@ product-specific research constraints or source exclusions.
 5. Group quotes into recurring **patterns** (typically 4-8) — a pattern is a claim with multiple
    independent quotes supporting it, not a single anecdote elevated to a trend.
 
+## Before claiming something is absent
+
+Never write "X is missing" or "nobody mentions X" from one search. Expand collapsed sections first
+(folded comment threads, "show more", tabs), then sweep several phrasings of the same idea, and
+list the phrasings tried in the "Source coverage" note. Page text searched before expanding can
+produce a false "not found".
+
 ## If a source is blocked
 
 Record it as blocked, not as evidence the pain point doesn't exist: "Reddit returned

@@ -35,7 +35,7 @@ A phase never starts before the one before it has real output.
 ## Honesty discipline — non-negotiable
 
 - A quote that can't be sourced doesn't go in the findings doc. `scripts/verify_sourcing.py` checks
-  this mechanically — see below.
+  this mechanically for blockquotes only — see `findings/README.md`.
 - A persona verdict must say what it's *not* sure about. A simulated user's confident-sounding
   opinion is not evidence of a real one's.
 - A headless capture reflects only that runner's network — treat an empty error capture as "no
@@ -65,6 +65,10 @@ not evidence it will work on a given runner's network.
 [`polyfetch-scrape`](https://github.com/qte77/polyfetch-scrape) — `USING.md` is the stable
 agent-facing contract. `polyfetch fetch`/`discover --json` for static pages; `render_session()` for
 real multi-step browser interaction (click, fill, screenshot) against a live product.
+
+In an unattended run, prefer a project-local tool install over a global one: a global install can
+wait on a permission prompt that nobody is there to answer. One unattended run stalled a browser
+session for a long time this way (the likely cause, not confirmed).
 
 ## Using this on a new product
 
