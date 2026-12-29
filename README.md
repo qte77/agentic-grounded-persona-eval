@@ -13,7 +13,7 @@ grounded in real evidence, not invented personas.
 The middle tool of a three-tool product suite:
 [agentic-signal-to-concept](https://github.com/qte77/agentic-signal-to-concept) -> this repo ->
 [agentic-market-research-to-gtm](https://github.com/qte77/agentic-market-research-to-gtm). It runs
-stand-alone on any product you describe in `config/target.md`. For how the tools hand off to each
+stand-alone on any product you describe in `config/target.md` (Phase 3 needs a live URL). For how the tools hand off to each
 other, and which handoffs are not defined yet, see
 [the suite overview](https://github.com/qte77/agentic-signal-to-concept#where-this-sits-in-the-suite).
 
