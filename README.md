@@ -8,6 +8,15 @@ grounded in real evidence, not invented personas.
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Ready-FF6B35?logo=anthropic&logoColor=white)](https://claude.ai/code)
 
+## Part of a suite, usable on its own
+
+The middle tool of a three-tool product suite:
+[agentic-signal-to-concept](https://github.com/qte77/agentic-signal-to-concept) -> this repo ->
+[agentic-market-research-to-gtm](https://github.com/qte77/agentic-market-research-to-gtm). It runs
+stand-alone on any product you describe in `config/target.md`. For how the tools hand off to each
+other, and which handoffs are not defined yet, see
+[the suite overview](https://github.com/qte77/agentic-signal-to-concept#where-this-sits-in-the-suite).
+
 ## The problem this solves
 
 Simulated-user testing is usually either skipped, or run with invented personas that reflect the
