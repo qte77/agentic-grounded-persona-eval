@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- `.github/workflows/ci.yaml`: CI runs `uv lock --check`, so a PR
+  whose `uv.lock` no longer matches `pyproject.toml` fails (qte77/.github#37)
 - `.github/dependabot.yml`: monthly Dependabot version updates for uv (Python) and GitHub Actions
   (one grouped PR per ecosystem) with a 7-day cooldown
 - CodeQL workflow (`.github/workflows/codeql.yaml`) scanning `python`, `actions` on every
