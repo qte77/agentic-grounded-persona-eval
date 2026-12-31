@@ -19,6 +19,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- `.claude/settings.json` no longer sets `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE`:
+  with the user-level `CLAUDE_CODE_AUTO_COMPACT_WINDOW=200000` it made
+  compaction fire at about 100K tokens
 - Docs (#4): `findings/README.md` and `README.md` now describe `verify_sourcing.py` as checking every
   blockquote in the file (not only §Research), and not inline quotes; the Tooling section warns that
   a global tool install can stall an unattended run; `research-analyst` expands collapsed sections
